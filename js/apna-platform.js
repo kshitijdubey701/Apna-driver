@@ -23,57 +23,59 @@
     plans: {
       "3hr_city": {
         id: "3hr_city",
-        name: "Short City Tour",
+        name: "3 Hours City",
         hours: 3,
         basePrice: 399,
-        overtimeRate: 99,
         badge: "Most Popular",
-        desc: "Ideal for city shopping, doctor visits, meetings & local errands."
+        desc: "3 hours of dedicated city service."
       },
-      "10hr_full": {
-        id: "10hr_full",
-        name: "Full-Day City Tour",
-        hours: 10,
-        basePrice: 899,
-        overtimeRate: 99,
-        badge: "Best Value",
-        desc: "10 hours of dedicated city service for family or business."
+      "6hr_city": {
+        id: "6hr_city",
+        name: "6 Hours City",
+        hours: 6,
+        basePrice: 649,
+        badge: "City Package",
+        desc: "6 hours of dedicated city service."
+      },
+      "9hr_city": {
+        id: "9hr_city",
+        name: "9 Hours City",
+        hours: 9,
+        basePrice: 949,
+        badge: "City Package",
+        desc: "9 hours of dedicated city service."
       },
       "12hr_city": {
         id: "12hr_city",
-        name: "Extended City Tour",
+        name: "12 Hours City",
         hours: 12,
-        basePrice: 999,
-        overtimeRate: 99,
+        basePrice: 1199,
         badge: "City Pro",
-        desc: "Full 12-hour city duty for extended itineraries."
+        desc: "12 hours of dedicated city service."
       },
-      "12hr_outstation": {
-        id: "12hr_outstation",
-        name: "12-Hr Outstation Tour",
+      "daily_rate": {
+        id: "daily_rate",
+        name: "Daily Rate",
         hours: 12,
-        basePrice: 1499,
-        overtimeRate: 99,
-        badge: "Outstation",
-        desc: "Trips to nearby destinations: Bhopal, Nagpur, Kanha, Bandhavgarh."
+        basePrice: 1299,
+        badge: "Daily",
+        desc: "12-hour daily driver service."
       },
-      "24hr_long": {
-        id: "24hr_long",
-        name: "24-Hour Round-the-Clock",
-        hours: 24,
-        basePrice: 1799,
-        overtimeRate: 99,
-        badge: "Long Tour",
-        desc: "All-day, overnight, weddings & multi-day journeys."
+      "full_day": {
+        id: "full_day",
+        name: "Full Day",
+        hours: 15,
+        basePrice: 2000,
+        badge: "Full Day",
+        desc: "15-hour full-day driver service."
       },
       "pickup_drop": {
         id: "pickup_drop",
-        name: "Airport / Station Express",
-        hours: 2,
-        basePrice: 499,
-        overtimeRate: 99,
+        name: "Pickup & Drop (One-Way)",
+        hours: 0,
+        basePrice: 0,
         badge: "Transfer",
-        desc: "Reliable airport, railway station or hospital transfers."
+        desc: "One-way fare calculated from road distance."
       }
     },
     transmissions: {
@@ -81,7 +83,30 @@
       automatic: { id: "automatic", name: "Automatic Transmission", surcharge: 50 },
       luxury: { id: "luxury", name: "Luxury / SUV / 4x4", surcharge: 150 }
     },
-    nightSurcharge: 150
+    pickupDrop: {
+      minimumBooking: 699,
+      firstSlabKm: 100,
+      firstSlabRate: 10,
+      secondSlabKm: 200,
+      secondSlabRate: 7,
+      aboveSecondSlabRate: 5
+    },
+    overtime: {
+      dayRate: 119,
+      nightRate: 200
+    },
+    cancellationFee: 49,
+    additionalCharges: {
+      driverFood: "Customer responsibility",
+      tollTax: "Paid separately",
+      parking: "Paid separately"
+    },
+    protection: {
+      proposedFee: 200,
+      maximumEligible: 5000,
+      subjectToApproval: true,
+      feeCollected: false
+    }
   };
 
   const Storage = {
@@ -185,32 +210,76 @@
   /**
    * Dynamic Fare Calculator
    */
+  function calculatePickupDropFare(distanceKm) {
+    const distance = Math.max(0, parseFloat(distanceKm) || 0);
+    const config = ApnaConfig.pickupDrop;
+    const firstSlabKm = Math.min(distance, config.firstSlabKm);
+    const secondSlabKm = Math.max(0, Math.min(distance, config.secondSlabKm) - config.firstSlabKm);
+    const thirdSlabKm = Math.max(0, distance - config.secondSlabKm);
+    const firstSlabCharge = firstSlabKm * config.firstSlabRate;
+    const secondSlabCharge = secondSlabKm * config.secondSlabRate;
+    const thirdSlabCharge = thirdSlabKm * config.aboveSecondSlabRate;
+    const rawDistanceFare = firstSlabCharge + secondSlabCharge + thirdSlabCharge;
+
+    return {
+      distanceKm: distance,
+      firstSlabKm,
+      secondSlabKm,
+      thirdSlabKm,
+      firstSlabCharge,
+      secondSlabCharge,
+      thirdSlabCharge,
+      rawDistanceFare,
+      minimumApplied: rawDistanceFare < config.minimumBooking,
+      distanceFare: Math.max(config.minimumBooking, rawDistanceFare),
+      minimumBooking: config.minimumBooking
+    };
+  }
+
   function calculateFare(options) {
     const planKey = options.planId || "3hr_city";
     const plan = ApnaConfig.plans[planKey] || ApnaConfig.plans["3hr_city"];
     const transmissionKey = options.transmission || "manual";
     const transmission = ApnaConfig.transmissions[transmissionKey] || ApnaConfig.transmissions["manual"];
-    const extraHours = parseInt(options.extraHours, 10) || 0;
+    const roadDistance = parseFloat(options.roadDistance) || 0;
+    const dayOvertimeHours = Math.max(0, parseInt(options.dayOvertimeHours, 10) || 0);
+    const legacyExtraHours = Math.max(0, parseInt(options.extraHours, 10) || 0);
+    const nightOvertimeHours = Math.max(0, parseInt(options.nightOvertimeHours, 10) || 0);
     const isNightDuty = Boolean(options.isNightDuty);
+    const resolvedNightHours = nightOvertimeHours || (isNightDuty ? legacyExtraHours : 0);
+    const resolvedDayHours = dayOvertimeHours || (isNightDuty ? 0 : legacyExtraHours);
 
-    const baseFare = plan.basePrice;
+    const pickupDrop = planKey === "pickup_drop" ? calculatePickupDropFare(roadDistance) : null;
+    const baseFare = pickupDrop ? 0 : plan.basePrice;
+    const distanceFare = pickupDrop ? pickupDrop.distanceFare : 0;
     const transmissionAddon = transmission.surcharge;
-    const extraHoursCost = extraHours * plan.overtimeRate;
-    const nightAllowance = isNightDuty ? ApnaConfig.nightSurcharge : 0;
+    const dayOvertimeCost = resolvedDayHours * ApnaConfig.overtime.dayRate;
+    const nightOvertimeCost = resolvedNightHours * ApnaConfig.overtime.nightRate;
+    const extraHoursCost = dayOvertimeCost + nightOvertimeCost;
 
-    const totalFare = baseFare + transmissionAddon + extraHoursCost + nightAllowance;
+    const totalFare = baseFare + distanceFare + transmissionAddon + extraHoursCost;
     const advanceAmount = Math.min(ApnaConfig.defaultAdvanceAmount, totalFare);
     const balancePayable = totalFare - advanceAmount;
 
     return {
       plan,
       transmission,
-      extraHours,
-      isNightDuty,
+      roadDistance,
+      pickupDrop,
+      dayOvertimeHours: resolvedDayHours,
+      nightOvertimeHours: resolvedNightHours,
+      extraHours: resolvedDayHours + resolvedNightHours,
+      isNightDuty: resolvedNightHours > 0,
       baseFare,
+      distanceFare,
       transmissionAddon,
       extraHoursCost,
-      nightAllowance,
+      dayOvertimeCost,
+      nightOvertimeCost,
+      nightAllowance: nightOvertimeCost,
+      additionalCharges: ApnaConfig.additionalCharges,
+      cancellationFee: ApnaConfig.cancellationFee,
+      protection: ApnaConfig.protection,
       totalFare,
       advanceAmount,
       balancePayable
@@ -338,5 +407,4 @@
   };
 
 })(window);
-
 
