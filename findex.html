@@ -7,7 +7,7 @@
   <title>Apna Driver | Book Verified Drivers in Jabalpur</title>
 
   <!-- ✅ Unique Meta Description -->
-  <meta name="description" content="Book verified drivers in Jabalpur – 3hr, 10hr, 12hr & 24hr plans for local, corporate and outstation trips. Safe, affordable, 24x7 service.">
+  <meta name="description" content="Book verified drivers in Jabalpur – 3, 6, 9, 12-hour city plans plus daily and full-day packages. Safe, affordable, 24x7 service.">
 
   <!-- ✅ Keywords for Local SEO -->
   <meta name="keywords" content="driver on demand Jabalpur, book driver Jabalpur, Apna Driver, hourly driver, pickup drop driver, outstation driver Jabalpur, personal chauffeur Jabalpur">
@@ -35,7 +35,6 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-W77SCH3H7L');
   </script>
   <!-- ✅ Structured Data -->
@@ -83,10 +82,12 @@
         },
         "areaServed": {"@type": "City","name": "Jabalpur"},
         "makesOffer": [
-          {"@type":"Offer","name":"3 Hours Driver","price":"399","priceCurrency":"INR"},
-          {"@type":"Offer","name":"10 Hours Driver","price":"899","priceCurrency":"INR"},
-          {"@type":"Offer","name":"12 Hours Driver","price":"999","priceCurrency":"INR"},
-          {"@type":"Offer","name":"24 Hours Driver","price":"1499","priceCurrency":"INR"}
+          {"@type":"Offer","name":"3 Hours City","price":"399","priceCurrency":"INR"},
+          {"@type":"Offer","name":"6 Hours City","price":"649","priceCurrency":"INR"},
+          {"@type":"Offer","name":"9 Hours City","price":"949","priceCurrency":"INR"},
+          {"@type":"Offer","name":"12 Hours City","price":"1199","priceCurrency":"INR"},
+          {"@type":"Offer","name":"Daily Rate","price":"1299","priceCurrency":"INR"},
+          {"@type":"Offer","name":"Full Day","price":"2000","priceCurrency":"INR"}
         ]
       }
     ]
@@ -185,7 +186,7 @@ if ("serviceWorker" in navigator) {
             <div class="icon-box">
               <div class="icon"><i class="bi bi-geo-alt"></i></div>
               <p class="title"><strong>Charges & Payment</strong></p>
-              <p class="description">Overtime Charges – ₹99 ,The duty charges include the driver’s fee and company
+              <p class="description">Day overtime – ₹119/hour; Night overtime – ₹200/hour. The duty charges include the driver’s fee and company
                 service</p>
             </div>
           </div><!--End Icon Box -->
@@ -194,7 +195,7 @@ if ("serviceWorker" in navigator) {
             <div class="icon-box">
               <div class="icon"><i class="bi bi-command"></i></div>
               <p class="title"><strong>Booking Cancellation</strong></p>
-              <p class="description">Advance Payment is mandatory at the time of booking, ₹99 cancellation fee</p>
+              <p class="description">Advance Payment is mandatory at the time of booking. Cancellation fee: ₹49.</p>
             </div>
           </div><!--End Icon Box -->
 
@@ -230,46 +231,58 @@ if ("serviceWorker" in navigator) {
                   <div class="col-6 col-md-4">
                     <input type="radio" class="btn-check" name="calc_plan" id="cp_3hr" value="3hr_city" checked>
                     <label class="btn btn-outline-primary w-100 text-start p-2" for="cp_3hr">
-                      <strong class="d-block small">3hr City</strong>
+                      <strong class="d-block small">3 Hours City</strong>
                       <span class="text-success fw-bold">₹399</span>
                     </label>
                   </div>
                   <div class="col-6 col-md-4">
-                    <input type="radio" class="btn-check" name="calc_plan" id="cp_10hr" value="10hr_full">
-                    <label class="btn btn-outline-primary w-100 text-start p-2" for="cp_10hr">
-                      <strong class="d-block small">10hr Full Day</strong>
-                      <span class="text-success fw-bold">₹899</span>
+                    <input type="radio" class="btn-check" name="calc_plan" id="cp_6hr" value="6hr_city">
+                    <label class="btn btn-outline-primary w-100 text-start p-2" for="cp_6hr">
+                      <strong class="d-block small">6 Hours City</strong>
+                      <span class="text-success fw-bold">₹649</span>
+                    </label>
+                  </div>
+                  <div class="col-6 col-md-4">
+                    <input type="radio" class="btn-check" name="calc_plan" id="cp_9hr" value="9hr_city">
+                    <label class="btn btn-outline-primary w-100 text-start p-2" for="cp_9hr">
+                      <strong class="d-block small">9 Hours City</strong>
+                      <span class="text-success fw-bold">₹949</span>
                     </label>
                   </div>
                   <div class="col-6 col-md-4">
                     <input type="radio" class="btn-check" name="calc_plan" id="cp_12hr" value="12hr_city">
                     <label class="btn btn-outline-primary w-100 text-start p-2" for="cp_12hr">
-                      <strong class="d-block small">12hr City</strong>
-                      <span class="text-success fw-bold">₹999</span>
+                      <strong class="d-block small">12 Hours City</strong>
+                      <span class="text-success fw-bold">₹1,199</span>
                     </label>
                   </div>
                   <div class="col-6 col-md-4">
-                    <input type="radio" class="btn-check" name="calc_plan" id="cp_outstation" value="12hr_outstation">
-                    <label class="btn btn-outline-primary w-100 text-start p-2" for="cp_outstation">
-                      <strong class="d-block small">12hr Outstation</strong>
-                      <span class="text-success fw-bold">₹1499</span>
+                    <input type="radio" class="btn-check" name="calc_plan" id="cp_daily" value="daily_rate">
+                    <label class="btn btn-outline-primary w-100 text-start p-2" for="cp_daily">
+                      <strong class="d-block small">Daily Rate (12 Hours)</strong>
+                      <span class="text-success fw-bold">₹1,299</span>
                     </label>
                   </div>
                   <div class="col-6 col-md-4">
-                    <input type="radio" class="btn-check" name="calc_plan" id="cp_24hr" value="24hr_long">
-                    <label class="btn btn-outline-primary w-100 text-start p-2" for="cp_24hr">
-                      <strong class="d-block small">24hr All-Day</strong>
-                      <span class="text-success fw-bold">₹1799</span>
+                    <input type="radio" class="btn-check" name="calc_plan" id="cp_full_day" value="full_day">
+                    <label class="btn btn-outline-primary w-100 text-start p-2" for="cp_full_day">
+                      <strong class="d-block small">Full Day (15 Hours)</strong>
+                      <span class="text-success fw-bold">₹2,000</span>
                     </label>
                   </div>
                   <div class="col-6 col-md-4">
                     <input type="radio" class="btn-check" name="calc_plan" id="cp_pickup" value="pickup_drop">
                     <label class="btn btn-outline-primary w-100 text-start p-2" for="cp_pickup">
                       <strong class="d-block small">Pickup / Drop</strong>
-                      <span class="text-success fw-bold">₹499</span>
+                      <span class="text-success fw-bold">From ₹699</span>
                     </label>
                   </div>
                 </div>
+              </div>
+
+              <div class="mb-3" id="calcDistanceGroup" style="display:none;">
+                <label class="form-label fw-bold small text-muted" for="calcRoadDistance">ROAD DISTANCE (KM)</label>
+                <input type="number" id="calcRoadDistance" class="form-control" min="0" step="0.1" value="0" inputmode="decimal">
               </div>
 
               <div class="row g-3 mb-3">
@@ -282,22 +295,26 @@ if ("serviceWorker" in navigator) {
                   </select>
                 </div>
                 <div class="col-md-6">
-                  <label class="form-label fw-bold small text-muted">EXTRA ESTIMATED HOURS (₹99/HR)</label>
-                  <select id="calcExtraHours" class="form-select">
+                  <label class="form-label fw-bold small text-muted">DAY OVERTIME (7 AM–9 PM) ₹119/HR</label>
+                  <select id="calcDayOvertimeHours" class="form-select">
                     <option value="0">0 Extra Hours</option>
-                    <option value="1">1 Extra Hour (+₹99)</option>
-                    <option value="2">2 Extra Hours (+₹198)</option>
-                    <option value="3">3 Extra Hours (+₹297)</option>
-                    <option value="4">4 Extra Hours (+₹396)</option>
+                    <option value="1">1 Extra Hour (+₹119)</option>
+                    <option value="2">2 Extra Hours (+₹238)</option>
+                    <option value="3">3 Extra Hours (+₹357)</option>
+                    <option value="4">4 Extra Hours (+₹476)</option>
                   </select>
                 </div>
               </div>
 
-              <div class="form-check p-3 bg-light rounded border">
-                <input class="form-check-input ms-0 me-2" type="checkbox" id="calcNightDuty">
-                <label class="form-check-label fw-bold small" for="calcNightDuty">
-                  Night Duty / Late Return (10:00 PM – 6:00 AM) <span class="badge bg-secondary ms-1">+₹150 Night Allowance</span>
-                </label>
+              <div class="mb-3">
+                <label class="form-label fw-bold small text-muted">NIGHT OVERTIME (9 PM–6 AM) ₹200/HR</label>
+                <select id="calcNightOvertimeHours" class="form-select">
+                  <option value="0">0 Extra Hours</option>
+                  <option value="1">1 Extra Hour (+₹200)</option>
+                  <option value="2">2 Extra Hours (+₹400)</option>
+                  <option value="3">3 Extra Hours (+₹600)</option>
+                  <option value="4">4 Extra Hours (+₹800)</option>
+                </select>
               </div>
 
             </div>
@@ -309,8 +326,8 @@ if ("serviceWorker" in navigator) {
                 <span class="badge bg-warning text-dark fw-bold px-3 py-2" id="calcBadge">Most Popular</span>
                 <span class="small opacity-75"><i class="bi bi-shield-check me-1"></i>Verified Driver</span>
               </div>
-              <h4 class="fw-bold mb-1" id="calcPlanName">Short City Tour</h4>
-              <p class="small opacity-75 mb-3" id="calcPlanDesc">Ideal for city shopping, doctor visits, meetings & local errands.</p>
+              <h4 class="fw-bold mb-1 text-white" id="calcPlanName">3 Hours City</h4>
+              <p class="small opacity-75 mb-3" id="calcPlanDesc">3 hours of dedicated city service.</p>
 
               <div class="border-top border-white border-opacity-25 pt-3 mb-3">
                 <div class="d-flex justify-content-between mb-1 small">
@@ -318,17 +335,32 @@ if ("serviceWorker" in navigator) {
                   <span class="fw-bold" id="calcBaseFare">₹399</span>
                 </div>
                 <div class="d-flex justify-content-between mb-1 small">
+                  <span>Road Distance Fare:</span>
+                  <span class="fw-bold" id="calcDistanceCost">₹0</span>
+                </div>
+                <div class="d-flex justify-content-between mb-1 small">
                   <span>Transmission Addon:</span>
                   <span class="fw-bold" id="calcTransAddon">₹0</span>
                 </div>
                 <div class="d-flex justify-content-between mb-1 small">
-                  <span>Extra Overtime Hours:</span>
-                  <span class="fw-bold" id="calcExtraCost">₹0</span>
+                  <span>Day Overtime:</span>
+                  <span class="fw-bold" id="calcDayOvertimeCost">₹0</span>
                 </div>
                 <div class="d-flex justify-content-between mb-1 small">
-                  <span>Night Duty Allowance:</span>
-                  <span class="fw-bold" id="calcNightCost">₹0</span>
+                  <span>Night Overtime:</span>
+                  <span class="fw-bold" id="calcNightOvertimeCost">₹0</span>
                 </div>
+                <div class="d-flex justify-content-between mb-1 small">
+                  <span>Cancellation Fee:</span>
+                  <span class="fw-bold" id="calcCancellationFee">₹49 (if applicable)</span>
+                </div>
+              </div>
+
+              <div class="border-top border-white border-opacity-25 pt-3 mb-3 small">
+                <div class="fw-bold mb-1"><i class="bi bi-shield-check me-1"></i>Accident Protection (separate)</div>
+                <div class="d-flex justify-content-between"><span>Proposed Fee:</span><strong id="calcProtectionFee">₹200/booking</strong></div>
+                <div class="d-flex justify-content-between"><span>Maximum Eligible Protection:</span><strong id="calcProtectionLimit">₹5,000</strong></div>
+                <div class="opacity-75">Subject to approval. Fee is not collected until legally and operationally approved.</div>
               </div>
 
               <div class="border-top border-white border-opacity-25 pt-3 mb-4">
@@ -527,9 +559,9 @@ if ("serviceWorker" in navigator) {
                   <i class="bi bi-broadcast"></i>
                 </div>
                 <a href="#contact" class="stretched-link">
-                  <h3>2. Full-Day City Tour</h3>
+                  <h3>2. 6-Hour City Tour</h3>
                 </a>
-                <p>10-hour city service for sightseeing, business travel, or day-long plans. Comfortable routes and professional drivers for ₹899.</p>
+                <p>6-hour city service for sightseeing, business travel, or day-long plans. Comfortable routes and professional drivers for ₹649.</p>
               </div>
             </div><!-- End Service Item -->
 
@@ -544,9 +576,9 @@ if ("serviceWorker" in navigator) {
                   <i class="bi bi-easel"></i>
                 </div>
                 <a href="#contact" class="stretched-link">
-                  <h3>3. Outstation Tour</h3>
+                  <h3>3. 12-Hour City Tour</h3>
                 </a>
-                <p>12-hour outstation driver service for nearby destinations like Bhopal, Nagpur, and Kanha. Safe, comfortable travel from ₹999.</p>
+                <p>12-hour city driver service for extended local travel. Safe, comfortable travel for ₹1,199.</p>
               </div>
             </div><!-- End Service Item -->
 
@@ -561,9 +593,9 @@ if ("serviceWorker" in navigator) {
                   <i class="bi bi-bounding-box-circles"></i>
                 </div>
                 <a href="#contact" class="stretched-link">
-                  <h3>4. Long Tour / 24-Hour Service</h3>
+                  <h3>4. Full-Day 15-Hour Service</h3>
                 </a>
-                <p>24-hour driver hire for weddings, long family trips, and business tours. Flexible all-day support with professional chauffeurs from ₹1499.</p>
+                <p>15-hour full-day driver hire for weddings, family trips, and business tours. Flexible support with professional chauffeurs for ₹2,000.</p>
                 <a href="#contact" class="stretched-link" aria-label="Book Long Tour Service"></a>
               </div>
             </div><!-- End Service Item -->
@@ -653,8 +685,8 @@ if ("serviceWorker" in navigator) {
                 <h4><sup>₹</sup>399<span> / 3 Hours</span></h4>
                 <ul>
                   <li><i class="bi bi-check"></i> <span>Pickup & Drop Services price extra </span></li>
-                  <li><i class="bi bi-check"></i> <span>No Driver Food</span></li>
-                  <li><i class="bi bi-check"></i> <span>Overtime: ₹99/hour</span></li>
+                  <li><i class="bi bi-check"></i> <span>Driver Food paid separately</span></li>
+                  <li><i class="bi bi-check"></i> <span>Day overtime: ₹119/hour; Night: ₹200/hour</span></li>
                 </ul>
                 <div class="text-center"><a href="#contact" class="buy-btn">Book Short Tour</a></div>
               </div>
@@ -662,12 +694,12 @@ if ("serviceWorker" in navigator) {
 
             <div class="col-lg-4 featured" data-aos="zoom-in" data-aos-delay="200">
               <div class="pricing-item">
-                <h3>Business Plan</h3>
-                <h4><sup>₹</sup>899<span> / 10 Hours</span></h4>
+                <h3>6 Hours City</h3>
+                <h4><sup>₹</sup>649<span> / 6 Hours</span></h4>
                 <ul>
                   <li><i class="bi bi-check"></i> <span>Pickup & Drop Services price extra</span></li>
                   <li><i class="bi bi-check"></i> <span> Driver Food and lodging are customer responsibility</span></li>
-                  <li><i class="bi bi-check"></i> <span>Overtime: ₹99/hour</span></li>
+                  <li><i class="bi bi-check"></i> <span>Day overtime: ₹119/hour; Night: ₹200/hour</span></li>
                 </ul>
                 <div class="text-center"><a href="#contact" class="buy-btn">Book Business Plan</a></div>
               </div>
@@ -675,12 +707,12 @@ if ("serviceWorker" in navigator) {
 
             <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="100">
               <div class="pricing-item">
-                <h3>City Tour </h3>
-                <h4><sup>₹</sup>999<span> / 12 Hours</span></h4>
+                <h3>9 Hours City</h3>
+                <h4><sup>₹</sup>949<span> / 9 Hours</span></h4>
                 <ul>
                   <li><i class="bi bi-check"></i> <span>Pickup & Drop Services price extra</span></li>
                   <li><i class="bi bi-check"></i> <span>Driver Food and lodging are customer responsibility</span></li>
-                  <li><i class="bi bi-check"></i> <span>Overtime: ₹99/hour</span></li>
+                  <li><i class="bi bi-check"></i> <span>Day overtime: ₹119/hour; Night: ₹200/hour</span></li>
 
                 </ul>
                 <div class="text-center"><a href="#contact" class="buy-btn">Book City Tour</a></div>
@@ -779,12 +811,13 @@ if ("serviceWorker" in navigator) {
                 <div class="col-md-6">
                   <label class="form-label small fw-bold text-muted">SERVICE PLAN *</label>
                   <select name="drive_plan" id="formDrivePlan" class="form-select" required>
-                    <option value="3hr_city">🚕 3 Hours City Tour – ₹399</option>
-                    <option value="10hr_full" selected>🚖 10 Hours Full Day – ₹899</option>
-                    <option value="12hr_city">🚗 12 Hours City Tour – ₹999</option>
-                    <option value="12hr_outstation">🚌 12 Hours Outstation Tour – ₹1499</option>
-                    <option value="24hr_long">🌟 24 Hours Round-the-Clock – ₹1799</option>
-                    <option value="pickup_drop">🛫 Airport / Station Transfer – ₹499</option>
+                    <option value="3hr_city" selected>🚕 3 Hours City – ₹399</option>
+                    <option value="6hr_city">🚖 6 Hours City – ₹649</option>
+                    <option value="9hr_city">🚗 9 Hours City – ₹949</option>
+                    <option value="12hr_city">🚙 12 Hours City – ₹1,199</option>
+                    <option value="daily_rate">🌟 Daily Rate (12 Hours) – ₹1,299</option>
+                    <option value="full_day">🌙 Full Day (15 Hours) – ₹2,000</option>
+                    <option value="pickup_drop">🛫 Pickup & Drop – Minimum ₹699</option>
                   </select>
                 </div>
 
@@ -824,6 +857,8 @@ if ("serviceWorker" in navigator) {
                 <div class="col-md-12 text-center pt-2">
                   <div class="loading text-primary fw-bold" style="display:none;"><i class="bi bi-arrow-repeat spin me-1"></i> Processing your booking...</div>
                   <div class="error-message text-danger mb-2"></div>
+                  <div class="text-start mb-2">
+
                   <div class="sent-message text-success mb-2" style="display:none;">Booking submitted! Opening payment window...</div>
                   <button type="submit" class="btn btn-primary btn-lg px-5 py-3 fw-bold w-100 shadow">
                     <i class="bi bi-shield-check me-2"></i> Review Booking & Pay Advance (₹99)
@@ -836,7 +871,7 @@ if ("serviceWorker" in navigator) {
           </div><!-- End Contact Form -->
 
         </div>
-
+  
         </div>
 
     </section><!-- /Contact Section -->
@@ -861,7 +896,7 @@ if ("serviceWorker" in navigator) {
                 <div class="faq-item faq-active">
                   <h3>What drive plans do you offer?</h3>
                   <div class="faq-content">
-                    <p>We provide flexible plans such as 3-hour city tour (₹399), 10-hour full-day (₹899), 12-hour outstation tour (₹999), and 24-hour long tour service (₹1499). Each plan is designed to cater to different travel needs, from short local trips to extended outstation journeys. Our pricing is transparent with no hidden costs, and we offer additional services like pickup/drop at competitive rates.</p>
+                    <p>We provide 3-hour city (₹399), 6-hour city (₹649), 9-hour city (₹949), 12-hour city (₹1,199), daily rate (₹1,299 for 12 hours), and full-day (₹2,000 for 15 hours) plans. Pickup & Drop starts at ₹699 with distance-based slabs.</p>
                   </div>
                   <i class="faq-toggle bi bi-chevron-right"></i>
                 </div><!-- End Faq item-->
@@ -869,7 +904,7 @@ if ("serviceWorker" in navigator) {
                 <div class="faq-item">
                   <h3>How much do your packages cost?</h3>
                   <div class="faq-content">
-                    <p>City tours start at ₹399 for 3 hours, full-day plans at ₹899 for 10 hours, 12-hour city tours at ₹999, and outstation tours at ₹1499 for 24 hours. These rates are competitive and include the driver's service. Additional charges may apply for overtime (₹99/hour), tolls, parking, and fuel, which are typically borne by the customer for transparency.</p>
+                    <p>City packages are ₹399 for 3 hours, ₹649 for 6 hours, ₹949 for 9 hours, and ₹1,199 for 12 hours. Daily rate is ₹1,299 for 12 hours and full-day is ₹2,000 for 15 hours. Driver food, toll tax, and parking are paid separately by the customer.</p>
                   </div>
                   <i class="faq-toggle bi bi-chevron-right"></i>
                 </div><!-- End Faq item-->
@@ -877,7 +912,7 @@ if ("serviceWorker" in navigator) {
                 <div class="faq-item">
                   <h3>Are there any extra charges I should know about?</h3>
                   <div class="faq-content">
-                    <p>Overtime is charged at ₹99 per hour beyond the package duration. For long or outstation trips, customers are responsible for driver food and lodging arrangements. Overnight journeys may require two drivers for safety and compliance with regulations. Toll fees, parking charges, and fuel costs are also the customer's responsibility to maintain transparency in our pricing structure.</p>
+                    <p>Day overtime (7 AM–9 PM) is ₹119 per hour and night overtime (9 PM–6 AM) is ₹200 per hour. Driver food and accommodation are the customer's responsibility. Toll tax and parking are paid separately. Cancellation fee is ₹49.</p>
                   </div>
                   <i class="faq-toggle bi bi-chevron-right"></i>
                 </div><!-- End Faq item-->
@@ -1018,6 +1053,7 @@ if ("serviceWorker" in navigator) {
             <div class="d-flex justify-content-between mb-1"><span>Customer:</span><strong id="modalCustName">-</strong></div>
             <div class="d-flex justify-content-between mb-1"><span>Duty Plan:</span><strong id="modalPlanName">-</strong></div>
             <div class="d-flex justify-content-between mb-1"><span>Reporting Time:</span><strong id="modalReportingTime">-</strong></div>
+            <div class="d-flex justify-content-between mb-1"><span>Accident Protection:</span><strong id="modalProtectionFee">₹0</strong></div>
             <div class="d-flex justify-content-between mb-1 text-success"><span>Total Fare:</span><strong id="modalTotalFare">₹0</strong></div>
             <div class="d-flex justify-content-between text-primary fw-bold"><span>Advance Payable:</span><strong id="modalAdvanceFare">₹99</strong></div>
           </div>
@@ -1072,30 +1108,43 @@ if ("serviceWorker" in navigator) {
       const sentMessage = document.querySelector(".sent-message");
       const errorMessage = document.querySelector(".error-message");
 
+      function formatRupees(value) {
+        return `₹${Number(value).toLocaleString("en-IN")}`;
+      }
+
       // Calculator logic
       function updateCalculator() {
         const selectedPlanInput = document.querySelector('input[name="calc_plan"]:checked');
         const planKey = selectedPlanInput ? selectedPlanInput.value : "3hr_city";
         const transKey = document.getElementById("calcTransmission").value;
-        const extraHours = parseInt(document.getElementById("calcExtraHours").value, 10) || 0;
-        const isNight = document.getElementById("calcNightDuty").checked;
+        const roadDistance = parseFloat(document.getElementById("calcRoadDistance").value) || 0;
+        const dayOvertimeHours = parseInt(document.getElementById("calcDayOvertimeHours").value, 10) || 0;
+        const nightOvertimeHours = parseInt(document.getElementById("calcNightOvertimeHours").value, 10) || 0;
 
         const result = window.ApnaPlatform.calculateFare({
           planId: planKey,
           transmission: transKey,
-          extraHours: extraHours,
-          isNightDuty: isNight
+          roadDistance: roadDistance,
+          dayOvertimeHours: dayOvertimeHours,
+          nightOvertimeHours: nightOvertimeHours
         });
 
         document.getElementById("calcPlanName").textContent = result.plan.name;
         document.getElementById("calcPlanDesc").textContent = result.plan.desc;
         document.getElementById("calcBadge").textContent = result.plan.badge || "Verified";
-        document.getElementById("calcBaseFare").textContent = `₹${result.baseFare}`;
-        document.getElementById("calcTransAddon").textContent = `₹${result.transmissionAddon}`;
-        document.getElementById("calcExtraCost").textContent = `₹${result.extraHoursCost}`;
-        document.getElementById("calcNightCost").textContent = `₹${result.nightAllowance}`;
-        document.getElementById("calcTotalFare").textContent = `₹${result.totalFare}`;
-        document.getElementById("calcAdvanceFare").textContent = `₹${result.advanceAmount}`;
+        document.getElementById("calcBaseFare").textContent = formatRupees(result.baseFare);
+        document.getElementById("calcDistanceCost").textContent = formatRupees(result.distanceFare);
+        document.getElementById("calcTransAddon").textContent = formatRupees(result.transmissionAddon);
+        document.getElementById("calcDayOvertimeCost").textContent = formatRupees(result.dayOvertimeCost);
+        document.getElementById("calcNightOvertimeCost").textContent = formatRupees(result.nightOvertimeCost);
+        document.getElementById("calcCancellationFee").textContent = `₹${result.cancellationFee} (if applicable)`;
+        document.getElementById("calcProtectionFee").textContent = `${formatRupees(result.protection.proposedFee)}/booking`;
+        document.getElementById("calcProtectionLimit").textContent = formatRupees(result.protection.maximumEligible);
+        document.getElementById("calcTotalFare").textContent = formatRupees(result.totalFare);
+        document.getElementById("calcAdvanceFare").textContent = formatRupees(result.advanceAmount);
+
+        const distanceGroup = document.getElementById("calcDistanceGroup");
+        distanceGroup.style.display = planKey === "pickup_drop" ? "block" : "none";
 
         // Sync with contact form drive plan
         const formDrivePlan = document.getElementById("formDrivePlan");
@@ -1107,8 +1156,9 @@ if ("serviceWorker" in navigator) {
       // Calc event listeners
       document.querySelectorAll('input[name="calc_plan"]').forEach(r => r.addEventListener("change", updateCalculator));
       document.getElementById("calcTransmission").addEventListener("change", updateCalculator);
-      document.getElementById("calcExtraHours").addEventListener("change", updateCalculator);
-      document.getElementById("calcNightDuty").addEventListener("change", updateCalculator);
+      document.getElementById("calcRoadDistance").addEventListener("input", updateCalculator);
+      document.getElementById("calcDayOvertimeHours").addEventListener("change", updateCalculator);
+      document.getElementById("calcNightOvertimeHours").addEventListener("change", updateCalculator);
       updateCalculator();
 
       // Quick location chips
@@ -1131,7 +1181,7 @@ if ("serviceWorker" in navigator) {
         const data = {};
         formData.forEach((val, key) => (data[key] = val));
 
-        const planKey = data.drive_plan || "10hr_full";
+        const planKey = data.drive_plan || "3hr_city";
         const transKey = data.transmission || "manual";
         const fare = window.ApnaPlatform.calculateFare({ planId: planKey, transmission: transKey });
 
@@ -1186,6 +1236,10 @@ if ("serviceWorker" in navigator) {
       });
     });
 
+
+  </script>
+
+  <script>
     function getLocation() {
       if (navigator.geolocation) {
         navigator.geolocation.getCurrentPosition(showPosition, showError);
@@ -1195,31 +1249,29 @@ if ("serviceWorker" in navigator) {
     }
 
     function showPosition(position) {
-      const lat = position.coords.latitude;
-      const lon = position.coords.longitude;
+      const latitude = position.coords.latitude;
+      const longitude = position.coords.longitude;
       const locationInput = document.getElementById("location");
-      locationInput.value = `GPS (${lat.toFixed(4)}, ${lon.toFixed(4)}) - Jabalpur`;
+      locationInput.value = `https://www.google.com/maps?q=${latitude},${longitude}`;
     }
 
     function showError(error) {
       switch (error.code) {
         case error.PERMISSION_DENIED:
-          alert("⚠️ Location permission denied. Please type your Jabalpur area/society name manually.");
+          alert("⚠️ User denied the request for Geolocation.");
           break;
         case error.POSITION_UNAVAILABLE:
           alert("⚠️ Location information is unavailable.");
           break;
         case error.TIMEOUT:
-          alert("⚠️ Location request timed out.");
+          alert("⚠️ The request to get user location timed out.");
           break;
-        default:
-          alert("⚠️ Could not fetch GPS location. Please type manually.");
+        case error.UNKNOWN_ERROR:
+          alert("⚠️ An unknown error occurred.");
           break;
       }
     }
   </script>
-
-
 </body>
 
 </html>
