@@ -7,7 +7,7 @@
   <title>Apna Driver | Book Verified Drivers in Jabalpur</title>
 
   <!-- ✅ Unique Meta Description -->
-  <meta name="description" content="Book verified drivers in Jabalpur – 3hr, 10hr, 12hr & 24hr plans for local, corporate and outstation trips. Safe, affordable, 24x7 service.">
+  <meta name="description" content="Book verified drivers in Jabalpur – 3, 6, 9, 12-hour city plans plus daily and full-day packages. Safe, affordable, 24x7 service.">
 
   <!-- ✅ Keywords for Local SEO -->
   <meta name="keywords" content="driver on demand Jabalpur, book driver Jabalpur, Apna Driver, hourly driver, pickup drop driver, outstation driver Jabalpur, personal chauffeur Jabalpur">
@@ -35,7 +35,6 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-W77SCH3H7L');
   </script>
   <!-- ✅ Structured Data -->
@@ -71,7 +70,7 @@
         "@id": "https://apnadrivers.com/#localbusiness",
         "name": "Apna Driver",
         "image": "https://apnadrivers.com/static/og/apna-driver-og.jpg",
-        "telephone": "+91-8989811258",
+        "telephone": "+91-8815384423",
         "priceRange": "₹₹",
         "address": {
           "@type": "PostalAddress",
@@ -83,10 +82,12 @@
         },
         "areaServed": {"@type": "City","name": "Jabalpur"},
         "makesOffer": [
-          {"@type":"Offer","name":"3 Hours Driver","price":"399","priceCurrency":"INR"},
-          {"@type":"Offer","name":"10 Hours Driver","price":"899","priceCurrency":"INR"},
-          {"@type":"Offer","name":"12 Hours Driver","price":"999","priceCurrency":"INR"},
-          {"@type":"Offer","name":"24 Hours Driver","price":"1499","priceCurrency":"INR"}
+          {"@type":"Offer","name":"3 Hours City","price":"399","priceCurrency":"INR"},
+          {"@type":"Offer","name":"6 Hours City","price":"649","priceCurrency":"INR"},
+          {"@type":"Offer","name":"9 Hours City","price":"949","priceCurrency":"INR"},
+          {"@type":"Offer","name":"12 Hours City","price":"1199","priceCurrency":"INR"},
+          {"@type":"Offer","name":"Daily Rate","price":"1299","priceCurrency":"INR"},
+          {"@type":"Offer","name":"Full Day","price":"2000","priceCurrency":"INR"}
         ]
       }
     ]
@@ -126,17 +127,19 @@ if ("serviceWorker" in navigator) {
 
       <nav id="navmenu" class="navmenu">
         <ul>
-          <li><a href="#hero" class="active">Home<br></a></li>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#calculator">Fare Calculator</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#services">Services</a></li>
-          <li><a href="driver.html">Become a driver</a></li>
-          <!--<li><a href="#portfolio">Portfolio</a></li> -->
-          <li><a href="term.html">Terms and Conditions</a></li>          
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="track.html">Track Booking</a></li>
+          <li><a href="driver.html">Become a Driver</a></li>
+          <li><a href="term.html">Terms</a></li>          
         </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
 
-      <a class="btn-getstarted" href="#contact">Book Now</a>
+      <a class="btn-getstarted" href="#calculator">Book Now</a>
 
     </div>
   </header>
@@ -156,7 +159,8 @@ if ("serviceWorker" in navigator) {
           </div>
         </div>
         <div class="text-center" data-aos="zoom-out" data-aos-delay="100">
-          <a href="#contact" class="btn-get-started">Get Started</a>
+          <a href="#calculator" class="btn-get-started me-2">Estimate Fare & Book</a>
+          <a href="track.html" class="btn-get-started" style="background: rgba(255,255,255,0.2); border: 1px solid #fff;">Track Booking</a>
         </div>
 
         <div class="row gy-4 mt-5">
@@ -182,7 +186,7 @@ if ("serviceWorker" in navigator) {
             <div class="icon-box">
               <div class="icon"><i class="bi bi-geo-alt"></i></div>
               <p class="title"><strong>Charges & Payment</strong></p>
-              <p class="description">Overtime Charges – ₹99 ,The duty charges include the driver’s fee and company
+              <p class="description">Day overtime – ₹119/hour; Night overtime – ₹200/hour. The duty charges include the driver’s fee and company
                 service</p>
             </div>
           </div><!--End Icon Box -->
@@ -191,7 +195,7 @@ if ("serviceWorker" in navigator) {
             <div class="icon-box">
               <div class="icon"><i class="bi bi-command"></i></div>
               <p class="title"><strong>Booking Cancellation</strong></p>
-              <p class="description">Advance Payment is mandatory at the time of booking, ₹99 cancellation fee</p>
+              <p class="description">Advance Payment is mandatory at the time of booking. Cancellation fee: ₹49.</p>
             </div>
           </div><!--End Icon Box -->
 
@@ -207,6 +211,179 @@ if ("serviceWorker" in navigator) {
       </div>
 
     </section><!-- /Hero Section -->
+
+    <!-- Live Fare Calculator Section -->
+    <section id="calculator" class="calculator section" style="background: #f8fafc; padding: 60px 0;">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Live Fare Calculator</h2>
+        <p>Instant transparent estimation for local, outstation, and corporate driver hire in Jabalpur.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <div class="p-4 bg-white rounded-4 shadow-sm border">
+              <h5 class="fw-bold mb-3 text-primary"><i class="bi bi-sliders me-2"></i>Select Duty Details</h5>
+              
+              <div class="mb-3">
+                <label class="form-label fw-bold small text-muted">CHOOSE SERVICE PLAN</label>
+                <div class="row g-2" id="calcPlanGrid">
+                  <div class="col-6 col-md-4">
+                    <input type="radio" class="btn-check" name="calc_plan" id="cp_3hr" value="3hr_city" checked>
+                    <label class="btn btn-outline-primary w-100 text-start p-2" for="cp_3hr">
+                      <strong class="d-block small">3 Hours City</strong>
+                      <span class="text-success fw-bold">₹399</span>
+                    </label>
+                  </div>
+                  <div class="col-6 col-md-4">
+                    <input type="radio" class="btn-check" name="calc_plan" id="cp_6hr" value="6hr_city">
+                    <label class="btn btn-outline-primary w-100 text-start p-2" for="cp_6hr">
+                      <strong class="d-block small">6 Hours City</strong>
+                      <span class="text-success fw-bold">₹649</span>
+                    </label>
+                  </div>
+                  <div class="col-6 col-md-4">
+                    <input type="radio" class="btn-check" name="calc_plan" id="cp_9hr" value="9hr_city">
+                    <label class="btn btn-outline-primary w-100 text-start p-2" for="cp_9hr">
+                      <strong class="d-block small">9 Hours City</strong>
+                      <span class="text-success fw-bold">₹949</span>
+                    </label>
+                  </div>
+                  <div class="col-6 col-md-4">
+                    <input type="radio" class="btn-check" name="calc_plan" id="cp_12hr" value="12hr_city">
+                    <label class="btn btn-outline-primary w-100 text-start p-2" for="cp_12hr">
+                      <strong class="d-block small">12 Hours City</strong>
+                      <span class="text-success fw-bold">₹1,199</span>
+                    </label>
+                  </div>
+                  <div class="col-6 col-md-4">
+                    <input type="radio" class="btn-check" name="calc_plan" id="cp_daily" value="daily_rate">
+                    <label class="btn btn-outline-primary w-100 text-start p-2" for="cp_daily">
+                      <strong class="d-block small">Daily Rate (12 Hours)</strong>
+                      <span class="text-success fw-bold">₹1,299</span>
+                    </label>
+                  </div>
+                  <div class="col-6 col-md-4">
+                    <input type="radio" class="btn-check" name="calc_plan" id="cp_full_day" value="full_day">
+                    <label class="btn btn-outline-primary w-100 text-start p-2" for="cp_full_day">
+                      <strong class="d-block small">Full Day (15 Hours)</strong>
+                      <span class="text-success fw-bold">₹2,000</span>
+                    </label>
+                  </div>
+                  <div class="col-6 col-md-4">
+                    <input type="radio" class="btn-check" name="calc_plan" id="cp_pickup" value="pickup_drop">
+                    <label class="btn btn-outline-primary w-100 text-start p-2" for="cp_pickup">
+                      <strong class="d-block small">Pickup / Drop</strong>
+                      <span class="text-success fw-bold">From ₹699</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mb-3" id="calcDistanceGroup" style="display:none;">
+                <label class="form-label fw-bold small text-muted" for="calcRoadDistance">ROAD DISTANCE (KM)</label>
+                <input type="number" id="calcRoadDistance" class="form-control" min="0" step="0.1" value="0" inputmode="decimal">
+              </div>
+
+              <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                  <label class="form-label fw-bold small text-muted">TRANSMISSION / CAR TYPE</label>
+                  <select id="calcTransmission" class="form-select">
+                    <option value="manual">Manual Transmission (+₹0)</option>
+                    <option value="automatic">Automatic Transmission (+₹50)</option>
+                    <option value="luxury">Luxury / SUV / 4x4 (+₹150)</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label fw-bold small text-muted">DAY OVERTIME (7 AM–9 PM) ₹119/HR</label>
+                  <select id="calcDayOvertimeHours" class="form-select">
+                    <option value="0">0 Extra Hours</option>
+                    <option value="1">1 Extra Hour (+₹119)</option>
+                    <option value="2">2 Extra Hours (+₹238)</option>
+                    <option value="3">3 Extra Hours (+₹357)</option>
+                    <option value="4">4 Extra Hours (+₹476)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label fw-bold small text-muted">NIGHT OVERTIME (9 PM–6 AM) ₹200/HR</label>
+                <select id="calcNightOvertimeHours" class="form-select">
+                  <option value="0">0 Extra Hours</option>
+                  <option value="1">1 Extra Hour (+₹200)</option>
+                  <option value="2">2 Extra Hours (+₹400)</option>
+                  <option value="3">3 Extra Hours (+₹600)</option>
+                  <option value="4">4 Extra Hours (+₹800)</option>
+                </select>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="p-4 rounded-4 text-white shadow" style="background: linear-gradient(135deg, #124265 0%, #2487ce 100%);">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge bg-warning text-dark fw-bold px-3 py-2" id="calcBadge">Most Popular</span>
+                <span class="small opacity-75"><i class="bi bi-shield-check me-1"></i>Verified Driver</span>
+              </div>
+              <h4 class="fw-bold mb-1 text-white" id="calcPlanName">3 Hours City</h4>
+              <p class="small opacity-75 mb-3" id="calcPlanDesc">3 hours of dedicated city service.</p>
+
+              <div class="border-top border-white border-opacity-25 pt-3 mb-3">
+                <div class="d-flex justify-content-between mb-1 small">
+                  <span>Base Plan Fare:</span>
+                  <span class="fw-bold" id="calcBaseFare">₹399</span>
+                </div>
+                <div class="d-flex justify-content-between mb-1 small">
+                  <span>Road Distance Fare:</span>
+                  <span class="fw-bold" id="calcDistanceCost">₹0</span>
+                </div>
+                <div class="d-flex justify-content-between mb-1 small">
+                  <span>Transmission Addon:</span>
+                  <span class="fw-bold" id="calcTransAddon">₹0</span>
+                </div>
+                <div class="d-flex justify-content-between mb-1 small">
+                  <span>Day Overtime:</span>
+                  <span class="fw-bold" id="calcDayOvertimeCost">₹0</span>
+                </div>
+                <div class="d-flex justify-content-between mb-1 small">
+                  <span>Night Overtime:</span>
+                  <span class="fw-bold" id="calcNightOvertimeCost">₹0</span>
+                </div>
+                <div class="d-flex justify-content-between mb-1 small">
+                  <span>Cancellation Fee:</span>
+                  <span class="fw-bold" id="calcCancellationFee">₹49 (if applicable)</span>
+                </div>
+              </div>
+
+              <div class="border-top border-white border-opacity-25 pt-3 mb-3 small">
+                <div class="fw-bold mb-1"><i class="bi bi-shield-check me-1"></i>Accident Protection (separate)</div>
+                <div class="d-flex justify-content-between"><span>Proposed Fee:</span><strong id="calcProtectionFee">₹200/booking</strong></div>
+                <div class="d-flex justify-content-between"><span>Maximum Eligible Protection:</span><strong id="calcProtectionLimit">₹5,000</strong></div>
+                <div class="opacity-75">Subject to approval. Fee is not collected until legally and operationally approved.</div>
+              </div>
+
+              <div class="border-top border-white border-opacity-25 pt-3 mb-4">
+                <div class="d-flex justify-content-between align-items-end">
+                  <div>
+                    <span class="small text-uppercase opacity-75">Estimated Total</span>
+                    <h2 class="fw-bold mb-0" id="calcTotalFare">₹399</h2>
+                  </div>
+                  <div class="text-end">
+                    <span class="small opacity-75">Advance to confirm</span>
+                    <h5 class="fw-bold mb-0 text-warning" id="calcAdvanceFare">₹99</h5>
+                  </div>
+                </div>
+              </div>
+
+              <a href="#contact" id="calcBookNowBtn" class="btn btn-warning text-dark w-100 py-3 fw-bold fs-6 shadow text-decoration-none d-block text-center">
+                <i class="bi bi-check2-circle me-1"></i> Book This Ride Now
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Live Fare Calculator Section -->
 
     <!-- About Section -->
     <section id="about" class="about section">
@@ -252,33 +429,33 @@ if ("serviceWorker" in navigator) {
 
           <div class="col-lg-3 col-md-6">
             <div class="stats-item text-center w-100 h-100">
-              <span data-purecounter-start="0" data-purecounter-end="232" data-purecounter-duration="1"
+              <span data-purecounter-start="0" data-purecounter-end="1250" data-purecounter-duration="1"
                 class="purecounter"></span>
-              <p>Clients</p>
+              <p>Happy Clients</p>
             </div>
           </div><!-- End Stats Item -->
 
           <div class="col-lg-3 col-md-6">
             <div class="stats-item text-center w-100 h-100">
-              <span data-purecounter-start="0" data-purecounter-end="521" data-purecounter-duration="1"
+              <span data-purecounter-start="0" data-purecounter-end="3500" data-purecounter-duration="1"
                 class="purecounter"></span>
-              <p>Projects</p>
+              <p>Safe Trips Completed</p>
             </div>
           </div><!-- End Stats Item -->
 
           <div class="col-lg-3 col-md-6">
             <div class="stats-item text-center w-100 h-100">
-              <span data-purecounter-start="0" data-purecounter-end="1453" data-purecounter-duration="1"
+              <span data-purecounter-start="0" data-purecounter-end="15000" data-purecounter-duration="1"
                 class="purecounter"></span>
-              <p>Hours Of Support</p>
+              <p>Driving Hours</p>
             </div>
           </div><!-- End Stats Item -->
 
           <div class="col-lg-3 col-md-6">
             <div class="stats-item text-center w-100 h-100">
-              <span data-purecounter-start="0" data-purecounter-end="32" data-purecounter-duration="1"
+              <span data-purecounter-start="0" data-purecounter-end="50" data-purecounter-duration="1"
                 class="purecounter"></span>
-              <p>Workers</p>
+              <p>Verified Drivers</p>
             </div>
           </div><!-- End Stats Item -->
 
@@ -287,7 +464,7 @@ if ("serviceWorker" in navigator) {
       </div>
       <div class="floating-icons">
         <!-- WhatsApp -->
-        <a href="https://wa.me/917702580211" target="_blank" class="float whatsapp" aria-label="Chat with Apna Driver on WhatsApp">
+        <a href="https://wa.me/918815384423" target="_blank" class="float whatsapp" aria-label="Chat with Apna Driver on WhatsApp">
           <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp" loading="lazy">
         </a>
 
@@ -382,9 +559,9 @@ if ("serviceWorker" in navigator) {
                   <i class="bi bi-broadcast"></i>
                 </div>
                 <a href="#contact" class="stretched-link">
-                  <h3>2. Full-Day City Tour</h3>
+                  <h3>2. 6-Hour City Tour</h3>
                 </a>
-                <p>10-hour city service for sightseeing, business travel, or day-long plans. Comfortable routes and professional drivers for ₹899.</p>
+                <p>6-hour city service for sightseeing, business travel, or day-long plans. Comfortable routes and professional drivers for ₹649.</p>
               </div>
             </div><!-- End Service Item -->
 
@@ -399,9 +576,9 @@ if ("serviceWorker" in navigator) {
                   <i class="bi bi-easel"></i>
                 </div>
                 <a href="#contact" class="stretched-link">
-                  <h3>3. Outstation Tour</h3>
+                  <h3>3. 12-Hour City Tour</h3>
                 </a>
-                <p>12-hour outstation driver service for nearby destinations like Bhopal, Nagpur, and Kanha. Safe, comfortable travel from ₹999.</p>
+                <p>12-hour city driver service for extended local travel. Safe, comfortable travel for ₹1,199.</p>
               </div>
             </div><!-- End Service Item -->
 
@@ -416,9 +593,9 @@ if ("serviceWorker" in navigator) {
                   <i class="bi bi-bounding-box-circles"></i>
                 </div>
                 <a href="#contact" class="stretched-link">
-                  <h3>4. Long Tour / 24-Hour Service</h3>
+                  <h3>4. Full-Day 15-Hour Service</h3>
                 </a>
-                <p>24-hour driver hire for weddings, long family trips, and business tours. Flexible all-day support with professional chauffeurs from ₹1499.</p>
+                <p>15-hour full-day driver hire for weddings, family trips, and business tours. Flexible support with professional chauffeurs for ₹2,000.</p>
                 <a href="#contact" class="stretched-link" aria-label="Book Long Tour Service"></a>
               </div>
             </div><!-- End Service Item -->
@@ -475,9 +652,8 @@ if ("serviceWorker" in navigator) {
                 <p><strong>Reserve Your Ride Instantly</strong></p>
                 <p>Experience top-quality driver hire in Jabalpur—Apna Driver ensures safety, reliability,
                   professionalism, and comfort for every journey, whether local, corporate, or outstation travel.</p>
-                <a class="cta-btn" href="tel:+91 8989811258"
-                  onclick="if(window.gtag){gtag('event','click',{event_category:'CTA',event_label:'CallNow'});}">Call To
-                  Action</a>
+                <a class="cta-btn" href="tel:+918815384423"
+                  onclick="if(window.gtag){gtag('event','click',{event_category:'CTA',event_label:'CallNow'});}">Call Helpline (+91 8815384423)</a>
               </div>
             </div>
           </div>
@@ -509,8 +685,8 @@ if ("serviceWorker" in navigator) {
                 <h4><sup>₹</sup>399<span> / 3 Hours</span></h4>
                 <ul>
                   <li><i class="bi bi-check"></i> <span>Pickup & Drop Services price extra </span></li>
-                  <li><i class="bi bi-check"></i> <span>No Driver Food</span></li>
-                  <li><i class="bi bi-check"></i> <span>Overtime: ₹99/hour</span></li>
+                  <li><i class="bi bi-check"></i> <span>Driver Food paid separately</span></li>
+                  <li><i class="bi bi-check"></i> <span>Day overtime: ₹119/hour; Night: ₹200/hour</span></li>
                 </ul>
                 <div class="text-center"><a href="#contact" class="buy-btn">Book Short Tour</a></div>
               </div>
@@ -518,12 +694,12 @@ if ("serviceWorker" in navigator) {
 
             <div class="col-lg-4 featured" data-aos="zoom-in" data-aos-delay="200">
               <div class="pricing-item">
-                <h3>Business Plan</h3>
-                <h4><sup>₹</sup>899<span> / 10 Hours</span></h4>
+                <h3>6 Hours City</h3>
+                <h4><sup>₹</sup>649<span> / 6 Hours</span></h4>
                 <ul>
                   <li><i class="bi bi-check"></i> <span>Pickup & Drop Services price extra</span></li>
                   <li><i class="bi bi-check"></i> <span> Driver Food and lodging are customer responsibility</span></li>
-                  <li><i class="bi bi-check"></i> <span>Overtime: ₹99/hour</span></li>
+                  <li><i class="bi bi-check"></i> <span>Day overtime: ₹119/hour; Night: ₹200/hour</span></li>
                 </ul>
                 <div class="text-center"><a href="#contact" class="buy-btn">Book Business Plan</a></div>
               </div>
@@ -531,12 +707,12 @@ if ("serviceWorker" in navigator) {
 
             <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="100">
               <div class="pricing-item">
-                <h3>City Tour </h3>
-                <h4><sup>₹</sup>999<span> / 12 Hours</span></h4>
+                <h3>9 Hours City</h3>
+                <h4><sup>₹</sup>949<span> / 9 Hours</span></h4>
                 <ul>
                   <li><i class="bi bi-check"></i> <span>Pickup & Drop Services price extra</span></li>
                   <li><i class="bi bi-check"></i> <span>Driver Food and lodging are customer responsibility</span></li>
-                  <li><i class="bi bi-check"></i> <span>Overtime: ₹99/hour</span></li>
+                  <li><i class="bi bi-check"></i> <span>Day overtime: ₹119/hour; Night: ₹200/hour</span></li>
 
                 </ul>
                 <div class="text-center"><a href="#contact" class="buy-btn">Book City Tour</a></div>
@@ -594,7 +770,7 @@ if ("serviceWorker" in navigator) {
               <i class="bi bi-telephone flex-shrink-0"></i>
               <div>
                 <strong>Call Us</strong>
-                <p>+91 8989811258</p>
+                <p><a href="tel:+918815384423" class="text-dark text-decoration-none fw-bold">+91 8815384423</a></p>
               </div>
             </div><!-- End Info Item -->
 
@@ -602,55 +778,92 @@ if ("serviceWorker" in navigator) {
               <i class="bi bi-envelope flex-shrink-0"></i>
               <div>
                 <strong>Email Us</strong>
-                <p>Apna.driver@gmail.com</p>
+                <p><a href="mailto:hr.apnadriver@gmail.com" class="text-dark text-decoration-none">hr.apnadriver@gmail.com</a></p>
               </div>
             </div><!-- End Info Item -->
 
           </div>
 
           <div class="col-lg-8">
-            <form id="bookingForm" data-aos-delay="200">
-              <div class="row gy-4">
+            <form id="bookingForm" data-aos-delay="200" class="p-4 bg-white rounded-4 shadow-sm border">
+              <div class="row gy-3">
                 <div class="col-md-6">
-                  <input type="text" name="name" placeholder="Your Name"  autocomplete="name" required>
+                  <label class="form-label small fw-bold text-muted">YOUR FULL NAME *</label>
+                  <input type="text" name="name" class="form-control" placeholder="e.g. Rahul Sharma" autocomplete="name" required>
                 </div>
                 <div class="col-md-6">
-                  <input type="email" name="email" placeholder="Your Email"  required>
+                  <label class="form-label small fw-bold text-muted">WHATSAPP / PHONE NUMBER *</label>
+                  <input type="tel" name="phone" class="form-control" placeholder="e.g. 9876543210" autocomplete="tel" required>
                 </div>
                 <div class="col-md-6">
-                  <input type="text" name="phone" placeholder="Your phone number"  autocomplete="tel" required>
+                  <label class="form-label small fw-bold text-muted">EMAIL (OPTIONAL)</label>
+                  <input type="email" name="email" class="form-control" placeholder="name@example.com">
                 </div>
-                <div class="col-md-6">
-                  <input type="date" name="date" placeholder="select date"  required>
+                <div class="col-md-3 col-6">
+                  <label class="form-label small fw-bold text-muted">DUTY DATE *</label>
+                  <input type="date" name="date" class="form-control" required>
                 </div>
-                <div class="col-md-6">
-                 <input type="time" name="time" class="form-control" placeholder="select time" required>
+                <div class="col-md-3 col-6">
+                  <label class="form-label small fw-bold text-muted">REPORTING TIME *</label>
+                  <input type="time" name="time" class="form-control" required>
                 </div>
+
                 <div class="col-md-6">
-                  <select name="drive_plan" class="form-control" required>
-                    <option value="">Select Drive Plan</option>
-                     <option value="3hr_city">🚕 3 Hours City Tour – ₹399</option>
-                     <option value="10hr_full">🚖 10 Hours Full Day – ₹899</option>
-                     <option value="12hr_outstation">🚌 12 Hours city tours. – ₹999</option>
-                     <option value="pickup_drop">🚌 12 Hours Outstation Tours. – ₹1499</option>
+                  <label class="form-label small fw-bold text-muted">SERVICE PLAN *</label>
+                  <select name="drive_plan" id="formDrivePlan" class="form-select" required>
+                    <option value="3hr_city" selected>🚕 3 Hours City – ₹399</option>
+                    <option value="6hr_city">🚖 6 Hours City – ₹649</option>
+                    <option value="9hr_city">🚗 9 Hours City – ₹949</option>
+                    <option value="12hr_city">🚙 12 Hours City – ₹1,199</option>
+                    <option value="daily_rate">🌟 Daily Rate (12 Hours) – ₹1,299</option>
+                    <option value="full_day">🌙 Full Day (15 Hours) – ₹2,000</option>
+                    <option value="pickup_drop">🛫 Pickup & Drop – Minimum ₹699</option>
+                  </select>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label small fw-bold text-muted">VEHICLE TRANSMISSION *</label>
+                  <select name="transmission" id="formTransmission" class="form-select" required>
+                    <option value="manual">Manual Gearbox (+₹0)</option>
+                    <option value="automatic">Automatic (Auto/CVT/AMT) (+₹50)</option>
+                    <option value="luxury">Luxury / SUV / 4x4 (+₹150)</option>
                   </select>
                 </div>
                 
-                <div>
-                  <input type="text" id="location"  name="location" placeholder="Enter Pickup Location or use GPS" required>
-                  <button type="button" onclick="getLocation()">📍 Use My Location</button>
+                <div class="col-12">
+                  <label class="form-label small fw-bold text-muted">PICKUP LOCATION / AREA IN JABALPUR *</label>
+                  <div class="input-group mb-2">
+                    <input type="text" id="location" name="location" class="form-control" placeholder="Enter pickup address, society, or landmark" required>
+                    <button class="btn btn-outline-primary" type="button" onclick="getLocation()"><i class="bi bi-geo-alt-fill me-1"></i> Use GPS</button>
+                  </div>
+                  <!-- Quick Jabalpur Area Chips -->
+                  <div class="d-flex flex-wrap gap-1 align-items-center">
+                    <span class="small text-muted me-1">Quick Select:</span>
+                    <button type="button" class="btn btn-sm btn-light border py-0 px-2 small quick-loc-btn">Madan Mahal</button>
+                    <button type="button" class="btn btn-sm btn-light border py-0 px-2 small quick-loc-btn">Wright Town</button>
+                    <button type="button" class="btn btn-sm btn-light border py-0 px-2 small quick-loc-btn">Civil Lines</button>
+                    <button type="button" class="btn btn-sm btn-light border py-0 px-2 small quick-loc-btn">Russell Chowk</button>
+                    <button type="button" class="btn btn-sm btn-light border py-0 px-2 small quick-loc-btn">Vijay Nagar</button>
+                    <button type="button" class="btn btn-sm btn-light border py-0 px-2 small quick-loc-btn">Gorakhpur</button>
+                    <button type="button" class="btn btn-sm btn-light border py-0 px-2 small quick-loc-btn">Jabalpur Station</button>
+                  </div>
                 </div>
-
 
                 <div class="col-md-12">
-                  <textarea class="form-control" name="message"  placeholder="Message" required></textarea>
+                  <label class="form-label small fw-bold text-muted">SPECIAL INSTRUCTIONS / LANDMARK (OPTIONAL)</label>
+                  <textarea class="form-control" name="message" rows="2" placeholder="Car model (e.g. Swift, Creta, Fortuner), exact house number, destination etc."></textarea>
                 </div>
 
-                <div class="col-md-12 text-center">
-                  <div class="loading" style="display:none;">Loading...</div>
-                  <div class="error-message" style="color:red;"></div>
-                  <div class="sent-message" style="display:none;">For Confirming call once. Thank you!</div>
-                  <button type="submit">Send Message</button>
+                <div class="col-md-12 text-center pt-2">
+                  <div class="loading text-primary fw-bold" style="display:none;"><i class="bi bi-arrow-repeat spin me-1"></i> Processing your booking...</div>
+                  <div class="error-message text-danger mb-2"></div>
+                  <div class="text-start mb-2">
+
+                  <div class="sent-message text-success mb-2" style="display:none;">Booking submitted! Opening payment window...</div>
+                  <button type="submit" class="btn btn-primary btn-lg px-5 py-3 fw-bold w-100 shadow">
+                    <i class="bi bi-shield-check me-2"></i> Review Booking & Pay Advance (₹99)
+                  </button>
+                  <div class="small text-muted mt-2"><i class="bi bi-lock-fill text-success me-1"></i>Pay ₹99 advance via UPI to lock driver; balance payable after trip completion.</div>
                 </div>
               </div>
             </form>
@@ -658,7 +871,7 @@ if ("serviceWorker" in navigator) {
           </div><!-- End Contact Form -->
 
         </div>
-
+  
         </div>
 
     </section><!-- /Contact Section -->
@@ -683,7 +896,7 @@ if ("serviceWorker" in navigator) {
                 <div class="faq-item faq-active">
                   <h3>What drive plans do you offer?</h3>
                   <div class="faq-content">
-                    <p>We provide flexible plans such as 3-hour city tour (₹399), 10-hour full-day (₹899), 12-hour outstation tour (₹999), and 24-hour long tour service (₹1499). Each plan is designed to cater to different travel needs, from short local trips to extended outstation journeys. Our pricing is transparent with no hidden costs, and we offer additional services like pickup/drop at competitive rates.</p>
+                    <p>We provide 3-hour city (₹399), 6-hour city (₹649), 9-hour city (₹949), 12-hour city (₹1,199), daily rate (₹1,299 for 12 hours), and full-day (₹2,000 for 15 hours) plans. Pickup & Drop starts at ₹699 with distance-based slabs.</p>
                   </div>
                   <i class="faq-toggle bi bi-chevron-right"></i>
                 </div><!-- End Faq item-->
@@ -691,7 +904,7 @@ if ("serviceWorker" in navigator) {
                 <div class="faq-item">
                   <h3>How much do your packages cost?</h3>
                   <div class="faq-content">
-                    <p>City tours start at ₹399 for 3 hours, full-day plans at ₹899 for 10 hours, 12-hour city tours at ₹999, and outstation tours at ₹1499 for 24 hours. These rates are competitive and include the driver's service. Additional charges may apply for overtime (₹99/hour), tolls, parking, and fuel, which are typically borne by the customer for transparency.</p>
+                    <p>City packages are ₹399 for 3 hours, ₹649 for 6 hours, ₹949 for 9 hours, and ₹1,199 for 12 hours. Daily rate is ₹1,299 for 12 hours and full-day is ₹2,000 for 15 hours. Driver food, toll tax, and parking are paid separately by the customer.</p>
                   </div>
                   <i class="faq-toggle bi bi-chevron-right"></i>
                 </div><!-- End Faq item-->
@@ -699,7 +912,7 @@ if ("serviceWorker" in navigator) {
                 <div class="faq-item">
                   <h3>Are there any extra charges I should know about?</h3>
                   <div class="faq-content">
-                    <p>Overtime is charged at ₹99 per hour beyond the package duration. For long or outstation trips, customers are responsible for driver food and lodging arrangements. Overnight journeys may require two drivers for safety and compliance with regulations. Toll fees, parking charges, and fuel costs are also the customer's responsibility to maintain transparency in our pricing structure.</p>
+                    <p>Day overtime (7 AM–9 PM) is ₹119 per hour and night overtime (9 PM–6 AM) is ₹200 per hour. Driver food and accommodation are the customer's responsibility. Toll tax and parking are paid separately. Cancellation fee is ₹49.</p>
                   </div>
                   <i class="faq-toggle bi bi-chevron-right"></i>
                 </div><!-- End Faq item-->
@@ -707,7 +920,7 @@ if ("serviceWorker" in navigator) {
                 <div class="faq-item">
                   <h3>How do I book a driver?</h3>
                   <div class="faq-content">
-                    <p>You can book directly through our website by filling out the contact form, call us at +91 8989811258, or WhatsApp us for instant booking. Advance booking is recommended for full-day or outstation trips to ensure availability. We also accept last-minute bookings for short city tours, subject to driver availability. Our team will confirm your booking details and provide driver information promptly.</p>
+                    <p>You can book directly through our website by using our live fare calculator, filling out the booking form, calling us at +91 8815384423, or messaging us on WhatsApp for instant booking. Advance booking is recommended for full-day or outstation trips to ensure availability. We also accept last-minute bookings for short city tours, subject to driver availability.</p>
                   </div>
                   <i class="faq-toggle bi bi-chevron-right"></i>
                 </div><!-- End Faq item-->
@@ -772,9 +985,11 @@ if ("serviceWorker" in navigator) {
           <h4>Useful Links</h4>
           <ul>
             <li><a href="index.html">Home</a></li>
-            <li><a href="#About">About us</a></li>
-            <li><a href="#Services">Services</a></li>
-            <li><a href="term.html">Terms and Conditions</a></li>
+            <li><a href="#calculator">Fare Calculator</a></li>
+            <li><a href="track.html">Track Booking</a></li>
+            <li><a href="driver.html">Become a Driver</a></li>
+            <li><a href="term.html">Terms & Conditions</a></li>
+            <li><a href="admin.html" class="text-muted"><i class="bi bi-shield-lock me-1"></i>Admin Portal</a></li>
           </ul>
         </div>
 
@@ -821,72 +1036,209 @@ if ("serviceWorker" in navigator) {
   <!-- Preloader -->
   <div id="preloader"></div>
 
+  <!-- Modal: Booking Confirmation & Dynamic UPI Payment -->
+  <div class="modal fade" id="bookingSuccessModal" tabindex="-1" data-bs-backdrop="static">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg" style="border-radius: 20px; overflow: hidden;">
+        <div class="modal-header text-white" style="background: linear-gradient(135deg, #124265 0%, #2487ce 100%);">
+          <div>
+            <h5 class="modal-title fw-bold mb-0"><i class="bi bi-patch-check-fill text-warning me-2"></i>Booking Initiated!</h5>
+            <small class="opacity-75">Booking Ref: <strong id="modalBookingId" class="text-white">#AD-0000</strong></small>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body p-4 text-center">
+          
+          <div class="alert alert-light border text-start py-2 px-3 mb-3 small">
+            <div class="d-flex justify-content-between mb-1"><span>Customer:</span><strong id="modalCustName">-</strong></div>
+            <div class="d-flex justify-content-between mb-1"><span>Duty Plan:</span><strong id="modalPlanName">-</strong></div>
+            <div class="d-flex justify-content-between mb-1"><span>Reporting Time:</span><strong id="modalReportingTime">-</strong></div>
+            <div class="d-flex justify-content-between mb-1"><span>Accident Protection:</span><strong id="modalProtectionFee">₹0</strong></div>
+            <div class="d-flex justify-content-between mb-1 text-success"><span>Total Fare:</span><strong id="modalTotalFare">₹0</strong></div>
+            <div class="d-flex justify-content-between text-primary fw-bold"><span>Advance Payable:</span><strong id="modalAdvanceFare">₹99</strong></div>
+          </div>
+
+          <!-- Dynamic UPI Section -->
+          <div class="p-3 bg-light rounded-3 border mb-3">
+            <h6 class="fw-bold text-dark mb-1"><i class="bi bi-wallet2 text-success me-1"></i>Pay ₹99 Advance via UPI</h6>
+            <p class="small text-muted mb-2">Scan QR code or click below to launch any UPI app</p>
+
+            <div id="modalQrCodeContainer" class="d-flex justify-content-center my-2"></div>
+            <div class="small fw-bold text-muted mb-2">VPA: <code>8815384423@ybl</code></div>
+
+            <!-- Mobile UPI Button -->
+            <a id="modalUpiIntentBtn" href="#" class="btn btn-primary w-100 py-2 fw-bold mb-2 shadow-sm">
+              <i class="bi bi-phone me-1"></i> Pay with GPay / PhonePe / Paytm
+            </a>
+          </div>
+
+          <!-- WhatsApp Confirmation -->
+          <a id="modalWhatsappBtn" href="#" target="_blank" class="btn btn-success w-100 py-2 fw-bold mb-2 shadow-sm">
+            <i class="bi bi-whatsapp me-2"></i> Confirm Booking on WhatsApp
+          </a>
+
+          <!-- Track Booking Button -->
+          <a id="modalTrackBtn" href="#" class="btn btn-outline-secondary w-100 py-2 btn-sm">
+            <i class="bi bi-geo-alt me-1"></i> Track Live Booking Status
+          </a>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Vendor JS Files -->
   <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <!--<script src=" /vendor/php-email-form/validate.js"></script>-->
   <script src="vendor/aos/aos.js"></script>
   <script src="vendor/purecounter/purecounter_vanilla.js"></script>
   <script src="vendor/glightbox/js/glightbox.min.js"></script>
   <script src="vendor/swiper/swiper-bundle.min.js"></script>
   <script src="vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
   <script src="vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="vendor/qrcode.min.js"></script>
 
-  <!-- Main JS File -->
+  <!-- Main JS & Apna Platform -->
   <script src="js/main.js"></script>
-
+  <script src="js/apna-platform.js"></script>
 
   <script>
-    const scriptURL = "https://script.google.com/macros/s/AKfycbyFmvNVfzZijT_k5rDXW-j9gJHLV3AAYBj96p8Ltp9LrqLRhFzYKttWb4nmniQqNLl0/exec";
-    const form = document.getElementById("bookingForm");
-    const loading = document.querySelector(".loading");
-    const sentMessage = document.querySelector(".sent-message");
-    const errorMessage = document.querySelector(".error-message");
+    document.addEventListener("DOMContentLoaded", function () {
+      const form = document.getElementById("bookingForm");
+      const loading = document.querySelector(".loading");
+      const sentMessage = document.querySelector(".sent-message");
+      const errorMessage = document.querySelector(".error-message");
 
-    form.addEventListener("submit", e => {
-      e.preventDefault();
-      loading.style.display = "block";
-      sentMessage.style.display = "none";
-      errorMessage.innerHTML = "";
+      function formatRupees(value) {
+        return `₹${Number(value).toLocaleString("en-IN")}`;
+      }
 
-      const formData = new FormData(form);
-      const data = {};
-      formData.forEach((value, key) => (data[key] = value));
+      // Calculator logic
+      function updateCalculator() {
+        const selectedPlanInput = document.querySelector('input[name="calc_plan"]:checked');
+        const planKey = selectedPlanInput ? selectedPlanInput.value : "3hr_city";
+        const transKey = document.getElementById("calcTransmission").value;
+        const roadDistance = parseFloat(document.getElementById("calcRoadDistance").value) || 0;
+        const dayOvertimeHours = parseInt(document.getElementById("calcDayOvertimeHours").value, 10) || 0;
+        const nightOvertimeHours = parseInt(document.getElementById("calcNightOvertimeHours").value, 10) || 0;
 
-      fetch(scriptURL, {
-        method: "POST",
-        body: JSON.stringify(data)
-      })
-        .then(response => response.json())
-        .then(res => {
-          loading.style.display = "none";
-          if (res.result === "success") {
-            sentMessage.style.display = "block";
-            form.reset();
-
-            // Prepare WhatsApp message
-            const message = encodeURIComponent(
-              `Booking Details:\n` +
-              `Name: ${data.name}\n` +
-              `Email: ${data.email}\n` +
-              `Phone: ${data.phone}\n` +
-              `Date: ${data.date}\n` +
-              `Time: ${data.time} - ${data.time2}\n` +
-              `Location: ${data.location}\n` +
-              `Drive Plan: ${data.drive_plan}\n` +
-              `Message: ${data.message}`
-            );
-            // Change number as needed
-            window.open(`https://wa.me/918989811258?text=${message}`, "_blank");
-          } else {
-            errorMessage.innerHTML = "Something went wrong!";
-          }
-        })
-        .catch(error => {
-          loading.style.display = "none";
-          errorMessage.innerHTML = "Error: " + error.message;
+        const result = window.ApnaPlatform.calculateFare({
+          planId: planKey,
+          transmission: transKey,
+          roadDistance: roadDistance,
+          dayOvertimeHours: dayOvertimeHours,
+          nightOvertimeHours: nightOvertimeHours
         });
+
+        document.getElementById("calcPlanName").textContent = result.plan.name;
+        document.getElementById("calcPlanDesc").textContent = result.plan.desc;
+        document.getElementById("calcBadge").textContent = result.plan.badge || "Verified";
+        document.getElementById("calcBaseFare").textContent = formatRupees(result.baseFare);
+        document.getElementById("calcDistanceCost").textContent = formatRupees(result.distanceFare);
+        document.getElementById("calcTransAddon").textContent = formatRupees(result.transmissionAddon);
+        document.getElementById("calcDayOvertimeCost").textContent = formatRupees(result.dayOvertimeCost);
+        document.getElementById("calcNightOvertimeCost").textContent = formatRupees(result.nightOvertimeCost);
+        document.getElementById("calcCancellationFee").textContent = `₹${result.cancellationFee} (if applicable)`;
+        document.getElementById("calcProtectionFee").textContent = `${formatRupees(result.protection.proposedFee)}/booking`;
+        document.getElementById("calcProtectionLimit").textContent = formatRupees(result.protection.maximumEligible);
+        document.getElementById("calcTotalFare").textContent = formatRupees(result.totalFare);
+        document.getElementById("calcAdvanceFare").textContent = formatRupees(result.advanceAmount);
+
+        const distanceGroup = document.getElementById("calcDistanceGroup");
+        distanceGroup.style.display = planKey === "pickup_drop" ? "block" : "none";
+
+        // Sync with contact form drive plan
+        const formDrivePlan = document.getElementById("formDrivePlan");
+        if (formDrivePlan) formDrivePlan.value = planKey;
+        const formTrans = document.getElementById("formTransmission");
+        if (formTrans) formTrans.value = transKey;
+      }
+
+      // Calc event listeners
+      document.querySelectorAll('input[name="calc_plan"]').forEach(r => r.addEventListener("change", updateCalculator));
+      document.getElementById("calcTransmission").addEventListener("change", updateCalculator);
+      document.getElementById("calcRoadDistance").addEventListener("input", updateCalculator);
+      document.getElementById("calcDayOvertimeHours").addEventListener("change", updateCalculator);
+      document.getElementById("calcNightOvertimeHours").addEventListener("change", updateCalculator);
+      updateCalculator();
+
+      // Quick location chips
+      document.querySelectorAll(".quick-loc-btn").forEach(btn => {
+        btn.addEventListener("click", function () {
+          const locInput = document.getElementById("location");
+          locInput.value = this.textContent.trim() + ", Jabalpur";
+          locInput.focus();
+        });
+      });
+
+      // Form submission
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        loading.style.display = "block";
+        sentMessage.style.display = "none";
+        errorMessage.innerHTML = "";
+
+        const formData = new FormData(form);
+        const data = {};
+        formData.forEach((val, key) => (data[key] = val));
+
+        const planKey = data.drive_plan || "3hr_city";
+        const transKey = data.transmission || "manual";
+        const fare = window.ApnaPlatform.calculateFare({ planId: planKey, transmission: transKey });
+
+        const bookingId = window.ApnaPlatform.generateBookingId();
+        const booking = {
+          id: bookingId,
+          name: data.name,
+          phone: data.phone,
+          email: data.email || "",
+          date: data.date,
+          time: data.time,
+          location: data.location,
+          planId: planKey,
+          planName: fare.plan.name,
+          transmissionName: fare.transmission.name,
+          totalFare: fare.totalFare,
+          advanceAmount: fare.advanceAmount,
+          message: data.message || "",
+          status: "pending",
+          createdAt: new Date().toISOString()
+        };
+
+        // Save to Google Sheets through the Apps Script API
+        window.ApnaPlatform.storage.saveBooking(booking);
+
+        loading.style.display = "none";
+        sentMessage.style.display = "block";
+        form.reset();
+
+        // 3. Show Dynamic Confirmation & Payment Modal
+        document.getElementById("modalBookingId").textContent = `#${booking.id}`;
+        document.getElementById("modalCustName").textContent = booking.name;
+        document.getElementById("modalPlanName").textContent = `${booking.planName} (${booking.transmissionName})`;
+        document.getElementById("modalReportingTime").textContent = `${booking.date} at ${booking.time}`;
+        document.getElementById("modalTotalFare").textContent = `₹${booking.totalFare}`;
+        document.getElementById("modalAdvanceFare").textContent = `₹${booking.advanceAmount}`;
+
+        // Generate UPI URI & QR
+        const upiUrl = window.ApnaPlatform.generateUPIUrl(booking.advanceAmount, booking.id, `Advance for #${booking.id}`);
+        document.getElementById("modalUpiIntentBtn").href = upiUrl;
+        window.ApnaPlatform.renderQRCode(document.getElementById("modalQrCodeContainer"), upiUrl, 160);
+
+        // WhatsApp direct link
+        const whatsappUrl = window.ApnaPlatform.createCustomerWhatsAppLink(booking);
+        document.getElementById("modalWhatsappBtn").href = whatsappUrl;
+
+        // Track booking link
+        document.getElementById("modalTrackBtn").href = `track.html?id=${booking.id}`;
+
+        const successModal = new bootstrap.Modal(document.getElementById("bookingSuccessModal"));
+        successModal.show();
+      });
     });
+
+
   </script>
+
   <script>
     function getLocation() {
       if (navigator.geolocation) {
@@ -920,8 +1272,6 @@ if ("serviceWorker" in navigator) {
       }
     }
   </script>
-
-
 </body>
 
 </html>
